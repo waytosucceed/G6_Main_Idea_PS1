@@ -1,0 +1,56 @@
+{
+  "heading": "G6_Main_Idea_MCQs",
+  "topics": [
+    {
+      "heading": "Main Idea",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["What is the meaning of the word artillery?"],
+    "options": [
+      { "text": "Small tools used for farming" },
+      { "text": "Large, powerful guns used in wars" },
+      { "text": "Vehicles used for transport" },
+      { "text": "A type of communication device" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": ["What does bombardment mean?"],
+    "options": [
+      { "text": "A peaceful meeting between neighbours" },
+      { "text": "A long journey across a river" },
+      { "text": "A continuous attack with bombs or weapons" },
+      { "text": "A celebration after winning a match" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": ["Who are Allies?"],
+    "options": [
+      { "text": "People who fight alone" },
+      { "text": "Countries or groups that work together" },
+      { "text": "Soldiers who guard the food supplies" },
+      { "text": "Leaders of a single nation" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": ["Which sentence correctly uses lead meaning \"to guide\"?"],
+    "options": [
+      { "text": "The pipe was made of lead." },
+      { "text": "Lead is a type of fish." },
+      { "text": "The statue was built from lead." },
+      { "text": "The teacher will lead the class to the library." }
+    ],
+    "answer": 3
+  }
+]
+
+
+    }
+  ]
+}
